@@ -1,0 +1,1 @@
+export const CONFIG={name:'CreditSplit',address:'0x80664f81aBf064066B40aEDF2E0fE7476ed3303D',rpc:'https://studio.genlayer.com/api',studio:'https://studio.genlayer.com/contracts',explorer:'https://explorer-studio.genlayer.com',network:'Studionet',chainId:61999,repository:'https://github.com/amzar1st/CreditSplit-Evidence-Based-Collaboration-Payouts',demoId:'CREDITSPLIT_DEMO_V1'};

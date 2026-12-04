@@ -1,0 +1,48 @@
+[
+  {
+    "method": "deploy",
+    "hash": "0xf70806a952afc0ec91b815e6781b806767fc8ea5836fadf7f67d3255f7b28ded"
+  },
+  {
+    "method": "create_collaboration",
+    "hash": "0xe49f1fdead435e368f05199ce6f2341f720747606b6cd26ce54778c7971eced7"
+  },
+  {
+    "method": "approve_rules:participant_b",
+    "hash": "0x1e32cea551275cacdeffaaf24119597b1b70b1f937f33b573c58d1a9c4a432ad"
+  },
+  {
+    "method": "approve_rules:participant_a",
+    "hash": "0x9078dacc2caffbc30e106dfd388d8d5a9c51d491d95d1dff0b4ac76f248cf6a7"
+  },
+  {
+    "method": "fund_and_lock",
+    "hash": "0x159404386bb1bada2b0c61814a44cdeffe97a3e2b97f979fadb53a2feecfbf47"
+  },
+  {
+    "method": "submit_evidence:DESIGN",
+    "hash": "0x4a81d2249c185a622c16368f3fa44270a4567dc465e165474a075b2cbd3ff514"
+  },
+  {
+    "method": "submit_evidence:IMPLEMENTATION",
+    "hash": "0x037d646296a85204e77f6b6fe6bea17b4cd7a48b926ac2f821987684df1524b2"
+  },
+  {
+    "method": "submit_evidence:TESTING",
+    "hash": "0x95e49f339096867fb2cd015be302149b4d8c01594f259e11729f0cfb978fd882"
+  },
+  {
+    "method": "submit_evidence:DOCUMENTATION",
+    "hash": "0x73d77a69a8ba42c2b6cf573eddc9e4422dcac7976ea3d16dcdab1ff7bb7aa627"
+  },
+  {
+    "method": "submit_evidence:HASH_CHECK",
+    "hash": "0x0e03c09487984acaa6343f7190062361435d75802845d277897b3b80152beef0"
+  },
+  {
+    "method": "assess:IMPLEMENTATION",
+    "hash": "0x350ffa80f8252005eda0aa313281cf744a996ec8359bc5d3cb2b9d7d2ad08651",
+    "expectFailure": true,
+    "reason": "Model explanation exceeded 1800 characters; fixed in candidate 1.0.2"
+  }
+]

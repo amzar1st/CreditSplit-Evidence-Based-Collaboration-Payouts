@@ -1,0 +1,148 @@
+{
+  "approvals": [
+    "0x9bb4f2c8d1487730245071d9fb17c0a0441707b0",
+    "0xd410a16a05022918e5f8fbc0f4acba41ad86f00c"
+  ],
+  "challenge_seconds": 60,
+  "created_at": 1796366125,
+  "deadline": 1796366484,
+  "dust": "0",
+  "expiry": 1796452884,
+  "funded": "1000000000000000000",
+  "id": "CREDITSPLIT_DEMO_V1",
+  "locked": true,
+  "participants": [
+    {
+      "github": "amzar1st",
+      "wallet": "0xd410a16a05022918e5f8fbc0f4acba41ad86f00c"
+    },
+    {
+      "github": "creditsplit-demo",
+      "wallet": "0x9bb4f2c8d1487730245071d9fb17c0a0441707b0"
+    }
+  ],
+  "refunded": "0",
+  "repository": "amzar1st/CreditSplit-Evidence-Based-Collaboration-Payouts",
+  "rules_hash": "e9e8f0edffbdcf797be692c62efe6b74d2e087b616330e4e487709511a9c9e03",
+  "slots": [
+    {
+      "assessments": [],
+      "budget": "400000000000000000",
+      "category": "implementation",
+      "challenged": false,
+      "challenges": [],
+      "claimed": false,
+      "criteria": [
+        "The deliverable states that allocation uses integer basis points.",
+        "The deliverable specifies a fixed 50 percent award for partial completion."
+      ],
+      "earned": "0",
+      "evidence": {
+        "commit": "d42ba6f4492acc04ec09c97458d592f56d36e60d",
+        "path": "docs/fixtures/accepted-deliverable.md",
+        "sha256": "933fdd91f6f2cd7cd803f6b93fd65cf4fac61eed7020b38b153a66c883b8f777",
+        "submitted_at": 1796366228
+      },
+      "id": "IMPLEMENTATION",
+      "refund": "0",
+      "settled": false,
+      "wallet": "0xd410a16a05022918e5f8fbc0f4acba41ad86f00c",
+      "weight_bps": 4000
+    },
+    {
+      "assessments": [],
+      "budget": "200000000000000000",
+      "category": "testing",
+      "challenged": false,
+      "challenges": [],
+      "claimed": false,
+      "criteria": [
+        "The test plan lists unauthorized claims and rounding conservation.",
+        "The file includes actual measured load-test results for 10000 simultaneous users."
+      ],
+      "earned": "0",
+      "evidence": {
+        "commit": "d42ba6f4492acc04ec09c97458d592f56d36e60d",
+        "path": "docs/fixtures/accepted-deliverable.md",
+        "sha256": "933fdd91f6f2cd7cd803f6b93fd65cf4fac61eed7020b38b153a66c883b8f777",
+        "submitted_at": 1796366232
+      },
+      "id": "TESTING",
+      "refund": "0",
+      "settled": false,
+      "wallet": "0xd410a16a05022918e5f8fbc0f4acba41ad86f00c",
+      "weight_bps": 2000
+    },
+    {
+      "assessments": [],
+      "budget": "150000000000000000",
+      "category": "documentation",
+      "challenged": false,
+      "challenges": [],
+      "claimed": false,
+      "criteria": [
+        "The file contains a complete Japanese language user manual."
+      ],
+      "earned": "0",
+      "evidence": {
+        "commit": "d42ba6f4492acc04ec09c97458d592f56d36e60d",
+        "path": "docs/fixtures/accepted-deliverable.md",
+        "sha256": "933fdd91f6f2cd7cd803f6b93fd65cf4fac61eed7020b38b153a66c883b8f777",
+        "submitted_at": 1796366234
+      },
+      "id": "DOCUMENTATION",
+      "refund": "0",
+      "settled": false,
+      "wallet": "0xd410a16a05022918e5f8fbc0f4acba41ad86f00c",
+      "weight_bps": 1500
+    },
+    {
+      "assessments": [],
+      "budget": "150000000000000000",
+      "category": "design",
+      "challenged": false,
+      "challenges": [],
+      "claimed": false,
+      "criteria": [
+        "The file describes a dashboard with earned allocations and held funds."
+      ],
+      "earned": "0",
+      "evidence": {
+        "commit": "d42ba6f4492acc04ec09c97458d592f56d36e60d",
+        "path": "docs/fixtures/accepted-deliverable.md",
+        "sha256": "933fdd91f6f2cd7cd803f6b93fd65cf4fac61eed7020b38b153a66c883b8f777",
+        "submitted_at": 1796366204
+      },
+      "id": "DESIGN",
+      "refund": "0",
+      "settled": false,
+      "wallet": "0x9bb4f2c8d1487730245071d9fb17c0a0441707b0",
+      "weight_bps": 1500
+    },
+    {
+      "assessments": [],
+      "budget": "100000000000000000",
+      "category": "testing",
+      "challenged": false,
+      "challenges": [],
+      "claimed": false,
+      "criteria": [
+        "The test plan covers challenge holds."
+      ],
+      "earned": "0",
+      "evidence": {
+        "commit": "d42ba6f4492acc04ec09c97458d592f56d36e60d",
+        "path": "docs/fixtures/accepted-deliverable.md",
+        "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+        "submitted_at": 1796366239
+      },
+      "id": "HASH_CHECK",
+      "refund": "0",
+      "settled": false,
+      "wallet": "0xd410a16a05022918e5f8fbc0f4acba41ad86f00c",
+      "weight_bps": 1000
+    }
+  ],
+  "sponsor": "0x9bb4f2c8d1487730245071d9fb17c0a0441707b0",
+  "title": "CreditSplit · Public lifecycle demonstration"
+}

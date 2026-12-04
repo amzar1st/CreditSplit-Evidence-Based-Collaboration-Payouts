@@ -1,0 +1,236 @@
+{
+  "project": "CreditSplit",
+  "network": "Studionet",
+  "chainId": 61999,
+  "rpc": "https://studio.genlayer.com/api",
+  "contract": "0x80664f81aBf064066B40aEDF2E0fE7476ed3303D",
+  "contractExplorer": "https://explorer-studio.genlayer.com/address/0x80664f81aBf064066B40aEDF2E0fE7476ed3303D",
+  "website": "https://creditsplit.wirymink515.chatgpt.site",
+  "verifiedAt": "2026-12-04T16:41:39.490Z",
+  "deployedVersion": "1.0.1",
+  "candidateVersion": "1.0.2",
+  "deployedSourceSha256": "f6d5f93e4d56f1d16717021f7c330381fe448ea9337e11d73a9aaac084edaac1",
+  "candidateSourceSha256": "d280bce043c7bdf7117811575c03ac1b2dfc2f7c4258cbe776b3567741ad6ffa",
+  "submissionReady": false,
+  "verificationStatus": "INCOMPLETE_LIVE_VALIDATION",
+  "checks": {
+    "networkIdentity": true,
+    "deployedSourceMatchesArchive": true,
+    "candidateSourceMatchesDeployment": false,
+    "unanimousRulesApproval": true,
+    "twoDistinctParticipantWallets": true,
+    "fundedAndLocked": true,
+    "fivePinnedEvidenceSubmissions": true,
+    "integerConservation": true,
+    "listedReceiptsVerified": true,
+    "allAssessmentsCompleted": false,
+    "claimsAndRefundsVerified": false
+  },
+  "remaining": [
+    "Deploy and verify version 1.0.2 using Studio built-in account",
+    "Verify all four assessment verdicts with real consensus",
+    "Verify challenge, settlement, recipient credit, refund and replay rejection"
+  ],
+  "transactions": [
+    {
+      "method": "deploy",
+      "hash": "0xf70806a952afc0ec91b815e6781b806767fc8ea5836fadf7f67d3255f7b28ded",
+      "status": "FINALIZED",
+      "phase": "finalized",
+      "execution": "FINISHED_WITH_RETURN",
+      "consensus": "MAJORITY_AGREE",
+      "from": "0x9bb4f2C8D1487730245071D9fB17C0A0441707b0",
+      "to": "0x80664f81aBf064066B40aEDF2E0fE7476ed3303D",
+      "validatorVotes": [
+        "AGREE",
+        "AGREE",
+        "IDLE",
+        "AGREE",
+        "IDLE"
+      ],
+      "explorer": "https://explorer-studio.genlayer.com/tx/0xf70806a952afc0ec91b815e6781b806767fc8ea5836fadf7f67d3255f7b28ded"
+    },
+    {
+      "method": "create_collaboration",
+      "hash": "0xe49f1fdead435e368f05199ce6f2341f720747606b6cd26ce54778c7971eced7",
+      "status": "FINALIZED",
+      "phase": "finalized",
+      "execution": "FINISHED_WITH_RETURN",
+      "consensus": "MAJORITY_AGREE",
+      "from": "0x9bb4f2C8D1487730245071D9fB17C0A0441707b0",
+      "to": "0x80664f81aBf064066B40aEDF2E0fE7476ed3303D",
+      "validatorVotes": [
+        "AGREE",
+        "IDLE",
+        "AGREE",
+        "AGREE",
+        "IDLE"
+      ],
+      "explorer": "https://explorer-studio.genlayer.com/tx/0xe49f1fdead435e368f05199ce6f2341f720747606b6cd26ce54778c7971eced7"
+    },
+    {
+      "method": "approve_rules:participant_b",
+      "hash": "0x1e32cea551275cacdeffaaf24119597b1b70b1f937f33b573c58d1a9c4a432ad",
+      "status": "FINALIZED",
+      "phase": "finalized",
+      "execution": "FINISHED_WITH_RETURN",
+      "consensus": "MAJORITY_AGREE",
+      "from": "0x9bb4f2C8D1487730245071D9fB17C0A0441707b0",
+      "to": "0x80664f81aBf064066B40aEDF2E0fE7476ed3303D",
+      "validatorVotes": [
+        "AGREE",
+        "AGREE",
+        "IDLE",
+        "IDLE",
+        "AGREE"
+      ],
+      "explorer": "https://explorer-studio.genlayer.com/tx/0x1e32cea551275cacdeffaaf24119597b1b70b1f937f33b573c58d1a9c4a432ad"
+    },
+    {
+      "method": "approve_rules:participant_a",
+      "hash": "0x9078dacc2caffbc30e106dfd388d8d5a9c51d491d95d1dff0b4ac76f248cf6a7",
+      "status": "FINALIZED",
+      "phase": "finalized",
+      "execution": "FINISHED_WITH_RETURN",
+      "consensus": "MAJORITY_AGREE",
+      "from": "0xd410A16A05022918E5F8FBC0f4aCBA41AD86F00C",
+      "to": "0x80664f81aBf064066B40aEDF2E0fE7476ed3303D",
+      "validatorVotes": [
+        "AGREE",
+        "IDLE",
+        "AGREE",
+        "IDLE",
+        "AGREE"
+      ],
+      "explorer": "https://explorer-studio.genlayer.com/tx/0x9078dacc2caffbc30e106dfd388d8d5a9c51d491d95d1dff0b4ac76f248cf6a7"
+    },
+    {
+      "method": "fund_and_lock",
+      "hash": "0x159404386bb1bada2b0c61814a44cdeffe97a3e2b97f979fadb53a2feecfbf47",
+      "status": "FINALIZED",
+      "phase": "finalized",
+      "execution": "FINISHED_WITH_RETURN",
+      "consensus": "MAJORITY_AGREE",
+      "from": "0x9bb4f2C8D1487730245071D9fB17C0A0441707b0",
+      "to": "0x80664f81aBf064066B40aEDF2E0fE7476ed3303D",
+      "validatorVotes": [
+        "AGREE",
+        "AGREE",
+        "IDLE",
+        "AGREE",
+        "IDLE"
+      ],
+      "explorer": "https://explorer-studio.genlayer.com/tx/0x159404386bb1bada2b0c61814a44cdeffe97a3e2b97f979fadb53a2feecfbf47"
+    },
+    {
+      "method": "submit_evidence:DESIGN",
+      "hash": "0x4a81d2249c185a622c16368f3fa44270a4567dc465e165474a075b2cbd3ff514",
+      "status": "FINALIZED",
+      "phase": "finalized",
+      "execution": "FINISHED_WITH_RETURN",
+      "consensus": "MAJORITY_AGREE",
+      "from": "0x9bb4f2C8D1487730245071D9fB17C0A0441707b0",
+      "to": "0x80664f81aBf064066B40aEDF2E0fE7476ed3303D",
+      "validatorVotes": [
+        "AGREE",
+        "IDLE",
+        "IDLE",
+        "AGREE",
+        "AGREE"
+      ],
+      "explorer": "https://explorer-studio.genlayer.com/tx/0x4a81d2249c185a622c16368f3fa44270a4567dc465e165474a075b2cbd3ff514"
+    },
+    {
+      "method": "submit_evidence:IMPLEMENTATION",
+      "hash": "0x037d646296a85204e77f6b6fe6bea17b4cd7a48b926ac2f821987684df1524b2",
+      "status": "FINALIZED",
+      "phase": "finalized",
+      "execution": "FINISHED_WITH_RETURN",
+      "consensus": "MAJORITY_AGREE",
+      "from": "0xd410A16A05022918E5F8FBC0f4aCBA41AD86F00C",
+      "to": "0x80664f81aBf064066B40aEDF2E0fE7476ed3303D",
+      "validatorVotes": [
+        "AGREE",
+        "AGREE",
+        "IDLE",
+        "AGREE",
+        "AGREE"
+      ],
+      "explorer": "https://explorer-studio.genlayer.com/tx/0x037d646296a85204e77f6b6fe6bea17b4cd7a48b926ac2f821987684df1524b2"
+    },
+    {
+      "method": "submit_evidence:TESTING",
+      "hash": "0x95e49f339096867fb2cd015be302149b4d8c01594f259e11729f0cfb978fd882",
+      "status": "FINALIZED",
+      "phase": "finalized",
+      "execution": "FINISHED_WITH_RETURN",
+      "consensus": "MAJORITY_AGREE",
+      "from": "0xd410A16A05022918E5F8FBC0f4aCBA41AD86F00C",
+      "to": "0x80664f81aBf064066B40aEDF2E0fE7476ed3303D",
+      "validatorVotes": [
+        "AGREE",
+        "AGREE",
+        "IDLE",
+        "AGREE",
+        "AGREE"
+      ],
+      "explorer": "https://explorer-studio.genlayer.com/tx/0x95e49f339096867fb2cd015be302149b4d8c01594f259e11729f0cfb978fd882"
+    },
+    {
+      "method": "submit_evidence:DOCUMENTATION",
+      "hash": "0x73d77a69a8ba42c2b6cf573eddc9e4422dcac7976ea3d16dcdab1ff7bb7aa627",
+      "status": "FINALIZED",
+      "phase": "finalized",
+      "execution": "FINISHED_WITH_RETURN",
+      "consensus": "MAJORITY_AGREE",
+      "from": "0xd410A16A05022918E5F8FBC0f4aCBA41AD86F00C",
+      "to": "0x80664f81aBf064066B40aEDF2E0fE7476ed3303D",
+      "validatorVotes": [
+        "AGREE",
+        "AGREE",
+        "IDLE",
+        "AGREE",
+        "AGREE"
+      ],
+      "explorer": "https://explorer-studio.genlayer.com/tx/0x73d77a69a8ba42c2b6cf573eddc9e4422dcac7976ea3d16dcdab1ff7bb7aa627"
+    },
+    {
+      "method": "submit_evidence:HASH_CHECK",
+      "hash": "0x0e03c09487984acaa6343f7190062361435d75802845d277897b3b80152beef0",
+      "status": "FINALIZED",
+      "phase": "finalized",
+      "execution": "FINISHED_WITH_RETURN",
+      "consensus": "MAJORITY_AGREE",
+      "from": "0xd410A16A05022918E5F8FBC0f4aCBA41AD86F00C",
+      "to": "0x80664f81aBf064066B40aEDF2E0fE7476ed3303D",
+      "validatorVotes": [
+        "IDLE",
+        "IDLE",
+        "AGREE",
+        "AGREE",
+        "AGREE"
+      ],
+      "explorer": "https://explorer-studio.genlayer.com/tx/0x0e03c09487984acaa6343f7190062361435d75802845d277897b3b80152beef0"
+    },
+    {
+      "method": "assess:IMPLEMENTATION",
+      "hash": "0x350ffa80f8252005eda0aa313281cf744a996ec8359bc5d3cb2b9d7d2ad08651",
+      "expectFailure": true,
+      "reason": "Model explanation exceeded 1800 characters; fixed in candidate 1.0.2",
+      "status": "FINALIZED",
+      "phase": "failed",
+      "execution": "FINISHED_WITH_ERROR",
+      "consensus": "MAJORITY_DISAGREE",
+      "from": "0xd410A16A05022918E5F8FBC0f4aCBA41AD86F00C",
+      "to": "0x80664f81aBf064066B40aEDF2E0fE7476ed3303D",
+      "validatorVotes": [
+        "DISAGREE",
+        "IDLE",
+        "DISAGREE",
+        "DISAGREE",
+        "DISAGREE"
+      ],
+      "explorer": "https://explorer-studio.genlayer.com/tx/0x350ffa80f8252005eda0aa313281cf744a996ec8359bc5d3cb2b9d7d2ad08651"
+    }
+  ]
+}

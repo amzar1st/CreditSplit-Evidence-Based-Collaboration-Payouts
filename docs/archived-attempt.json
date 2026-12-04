@@ -1,0 +1,18 @@
+{
+  "contract": "0xdA92e2bd132bfa7c3376701da12771490eACbCDe",
+  "reason": "v0.4 renamed run_nondet_unsafe to run_nondet; initial two assessments failed; original rules and accounting remain unchanged",
+  "transactions": [
+    "https://explorer-studio.genlayer.com/tx/0x1228b35455087e7834863acbb1eb0679c742cff46035c5c45b72c8709fbc3d3d",
+    "https://explorer-studio.genlayer.com/tx/0x5f89da86c89f71a42f211bdc7e6926d6df198e4e767f277849841cee8130edbf",
+    "https://explorer-studio.genlayer.com/tx/0x187ff1760f000c6c7dc937f6841f74fe3d3e1b8502a00d82b1dc985802c4e234",
+    "https://explorer-studio.genlayer.com/tx/0xef88cb06bca67f99633bd3f3b808ab751d514d42fe6e45a8c23bef931db38738",
+    "https://explorer-studio.genlayer.com/tx/0xa84ee04c2e1bff5ca9412f90bf1ca2466d282eb5beba9ed7779c6094e8dd03e3",
+    "https://explorer-studio.genlayer.com/tx/0x18846dbe6a6d0a057eeaac99f47131c37d5a6295270ae9200511ea3fa195d652",
+    "https://explorer-studio.genlayer.com/tx/0x82a432de9e486d817a95b328d3a47d63210318b631e05f68d89bbd14959de7f1",
+    "https://explorer-studio.genlayer.com/tx/0x2dec50688a5c8fd29c584b483d784c2871717b3b2d5a7681a38a939a1937f5ea",
+    "https://explorer-studio.genlayer.com/tx/0xa7dc0a74765e58c0b3c5871888cb22c97d75c9e262960a6b386484a88fb3ecd5",
+    "https://explorer-studio.genlayer.com/tx/0x36ba8fb6a814f74e51f09e1491f2da9669ed9c7a2a70d18de56c8d6a4c075322",
+    "https://explorer-studio.genlayer.com/tx/0x9d77d7b6096738efc4188e207554baaaa66d89319c14611389dc792dcb419bac",
+    "https://explorer-studio.genlayer.com/tx/0x17fa21c0928bbb60e5aae575634a61c1b0656f0c7ec8508321a7b29ca2510202"
+  ]
+}

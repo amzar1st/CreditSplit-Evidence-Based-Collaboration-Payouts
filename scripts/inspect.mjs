@@ -1,0 +1,2 @@
+import fs from 'node:fs';import {createClient} from 'genlayer-js';import {studionet} from 'genlayer-js/chains';
+const c=createClient({chain:studionet});const tx=await c.getTransaction({hash:process.argv[2]??JSON.parse(fs.readFileSync('docs/deploy-pending.json')).hash});fs.writeFileSync('/tmp/creditsplit-tx.json',JSON.stringify(tx,(_,v)=>typeof v==='bigint'?String(v):v,2));console.log(JSON.stringify({status:tx.statusName,execution:tx.txExecutionResultName,data:tx.data,result:tx.result,from:tx.from_address,to:tx.to_address},(_,v)=>typeof v==='bigint'?String(v):v));
