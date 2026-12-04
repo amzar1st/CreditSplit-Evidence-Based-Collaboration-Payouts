@@ -21,7 +21,7 @@ The machine-readable source of truth is [deployment.json](../public/deployment.j
 - Five commit-pinned evidence submissions recorded from their assigned wallets.
 - The first assessment failed with a model explanation exceeding 1800 characters. No credit was awarded. The receipt is preserved as a real failure test.
 - Candidate 1.0.2 deterministically bounds only the explanatory prose without changing any criterion result, provenance or payout decision; two regression tests cover this fix.
-- Desktop browser inspection confirmed live dashboard reads before the runtime was paused. Remaining browser checks must be repeated against the published version.
+- Published-site browser checks confirmed live dashboard and evidence reads, approval input preparation, and correct tracking of both a finalized successful deployment and a finalized unsuccessful assessment. A desktop screenshot is saved in docs/screenshots/overview.jpg. Responsive CSS is included; mobile viewport behavior has not been browser-verified.
 
 ## Blocked live checks
 

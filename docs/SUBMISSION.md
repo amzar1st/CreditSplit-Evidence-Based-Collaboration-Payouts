@@ -7,7 +7,7 @@
 - Project name: **CreditSplit**
 - Short tagline: **Agreed rules. Verified work. Transparent payouts.**
 - Suggested topics: collaboration, DAO tooling, evidence verification.
-- Logo: [public/logo.svg](../public/logo.svg); a PNG is provided when generated.
+- Logo: [256px PNG](../public/logo.png) and [SVG](../public/logo.svg).
 - Repository: https://github.com/amzar1st/CreditSplit-Evidence-Based-Collaboration-Payouts
 - Website: https://creditsplit.wirymink515.chatgpt.site
 - Existing development contract: https://explorer-studio.genlayer.com/address/0x80664f81aBf064066B40aEDF2E0fE7476ed3303D
